@@ -2,21 +2,7 @@ import { NextLink } from "@site/utilities/deps";
 
 export function HeroSection() {
   return (
-    <section className="mx-auto max-w-2xl py-10 sm:py-20 lg:py-32">
-      <div className="hidden sm:mb-8 sm:flex sm:justify-center">
-        <div className="relative rounded-full px-3 py-1 text-sm leading-6 text-gray-600 ring-1 ring-gray-900/10 hover:ring-gray-900/20">
-          If you want to contribute to the project.{" "}
-          <a
-            target="_blank"
-            href="https://github.com/maxvien/next-shopify-storefront"
-            className="font-semibold text-indigo-600"
-            rel="noreferrer noopener"
-          >
-            <span className="absolute inset-0" aria-hidden="true" />
-            Go here <span aria-hidden="true">&rarr;</span>
-          </a>
-        </div>
-      </div>
+    <section className="mx-auto max-w-2xl py-24 sm:py-32 lg:py-40">
       <div className="text-center">
         <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl">Next Shopify Storefront</h1>
         <p className="mt-6 text-lg leading-8 text-gray-600">
@@ -30,14 +16,6 @@ export function HeroSection() {
           >
             Browse Products
           </NextLink>
-          <a
-            href="https://github.com/maxvien/next-shopify-storefront"
-            className="text-sm leading-6 font-semibold text-gray-900"
-            target="_blank"
-            rel="noreferrer noopener"
-          >
-            Get Source Code <span aria-hidden="true">→</span>
-          </a>
         </div>
       </div>
     </section>
